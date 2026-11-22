@@ -2,6 +2,7 @@ import { BreadcrumbData, socialImage } from '@/components/StructuredData';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { cases } from '@/content/cases';
+import PatientVideo from '@/components/PatientVideo';
 import './cases.css';
 
 export const metadata: Metadata = {
@@ -29,6 +30,10 @@ export default function CasesPage() {
       <p>בכל מדד מוצגים הציון לפני התהליך, הציון בסיומו והשינוי בנקודות. במדדים המוצגים כאן, ציון נמוך יותר משקף פחות תסמינים שדווחו. שמות המדדים מתארים בשפה פשוטה את מה שנמדד.</p>
       <p>אלו ציונים מתוך שאלוני דיווח עצמי. למדדים שונים יש סולמות שונים, ולכן אין להשוות את מספר הנקודות בין מדד חרדה למדד שינה או פוסט־טראומה. ציון בודד אינו אבחנה ואינו קביעה של החלמה.</p>
       <p>אלה מקרים נבחרים מהקליניקה. לצד תיאור השינוי בחיי היומיום מובאים המדדים שתועדו וההקשר של כל מקרה. המדדים מתארים את התהליך האישי ואינם אומדן לשיעור ההצלחה של הטיפול.</p>
+    </div></section>
+    <section className="copy-section case-video-section" aria-labelledby="case-video-heading"><div className="editorial-shell copy-reading-width">
+      <h2 id="case-video-heading">עדות מצולמת מהקליניקה</h2>
+      <PatientVideo />
     </div></section>
     <section id="stories" className="case-stories"><div className="editorial-shell">
       <div className="case-section-title"><p className="section-kicker">חוויות מתוך הדרך</p><h2>השינוי בחיים, לצד השינוי במדדים</h2></div>

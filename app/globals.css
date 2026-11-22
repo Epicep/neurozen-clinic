@@ -995,8 +995,24 @@ a.neuropuncture-area-card:hover { background: #edf3ef; }
 .copy-coming-soon-image { margin: 2.5rem 0 0; max-width: 560px; }
 .copy-coming-soon-image img { display: block; width: 100%; height: auto; }
 .reviewed-copy a:focus-visible, .reviewed-copy summary:focus-visible { outline: 3px solid var(--editorial-gold); outline-offset: 5px; }
+.patient-video { display: grid; grid-template-columns: minmax(210px, 290px) 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3rem); margin: 2.4rem 0 0; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--editorial-line); border-radius: 16px; background: #f2f6f2; }
+.patient-video-player { position: relative; width: 100%; max-width: 290px; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 12px; background: #173b36; box-shadow: 0 14px 32px #163f3526; }
+.patient-video-player button, .patient-video-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+.patient-video-player button { position: relative; padding: 0; cursor: pointer; background: #173b36; }
+.patient-video-player img { width: 100%; height: 100%; object-fit: cover; }
+.patient-video-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 68px; height: 68px; padding-inline-start: 4px; border-radius: 50%; background: #fff; color: var(--editorial-deep); font-size: 1.5rem; box-shadow: 0 6px 24px #0005; }
+.patient-video-duration { position: absolute; bottom: 12px; left: 12px; padding: 3px 7px; border-radius: 4px; background: #000a; color: #fff; font-size: .8rem; direction: ltr; }
+.patient-video-copy h3 { margin: .25rem 0 1rem; font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.3; }
+.patient-video-copy p { margin: 0 0 .9rem; }
+.patient-video-copy .patient-video-note { font-size: .9rem; color: #50665c; }
+.patient-video-copy a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--editorial-green); }
+.patient-video-player button:focus-visible { outline: 3px solid var(--editorial-gold); outline-offset: -5px; }
+.case-video-section h2 { margin-bottom: 0; }
 @media (min-width: 1001px) { .editorial-header-inner { grid-template-columns: 230px 1fr 205px; gap: 18px; } .editorial-header nav { gap: 20px; } .editorial-header nav a { font-size: .875rem; } }
 @media (max-width: 700px) {
+  .patient-video { grid-template-columns: 1fr; justify-items: center; }
+  .patient-video-copy { width: 100%; }
+  .patient-video-player { width: min(100%, 290px); }
   .copy-card-grid { grid-template-columns: 1fr; }
   .copy-section { padding: 2.8rem 0; }
   .copy-card-grid article { padding: 1.4rem; }

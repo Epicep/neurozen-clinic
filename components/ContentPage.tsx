@@ -42,7 +42,7 @@ function PractitionerPortrait() {
   </figure>;
 }
 
-export default function ContentPage({ content, home = false, faq = false, comingSoon = false, sectionIds = [], showPractitionerPortrait = false, canonicalPath, parentBreadcrumb }: {content:string; home?:boolean; faq?:boolean; comingSoon?:boolean; sectionIds?:string[]; showPractitionerPortrait?:boolean; canonicalPath?:string; parentBreadcrumb?:BreadcrumbParent}) {
+export default function ContentPage({ content, home = false, faq = false, comingSoon = false, sectionIds = [], showPractitionerPortrait = false, canonicalPath, parentBreadcrumb, sectionExtras = {} }: {content:string; home?:boolean; faq?:boolean; comingSoon?:boolean; sectionIds?:string[]; showPractitionerPortrait?:boolean; canonicalPath?:string; parentBreadcrumb?:BreadcrumbParent; sectionExtras?:Record<string, ReactNode>}) {
   const sections = content.trim().split(/^## /m);
   const hero = sections[0];
   const titleMatch = hero.match(/^# (.+)$/m);
@@ -81,7 +81,7 @@ export default function ContentPage({ content, home = false, faq = false, coming
             <h2>{heading}</h2>
             {layout === 'practitioner' && <PractitionerPortrait />}
           </div>
-          <div className="copy-section-content">{sectionBody(body,isFaq,cards,layout === 'domains')}</div>
+          <div className="copy-section-content">{sectionBody(body,isFaq,cards,layout === 'domains')}{sectionExtras[heading]}</div>
         </div>
       </section>;
     })}

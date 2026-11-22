@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ContentPage from '@/components/ContentPage';
+import PatientVideo from '@/components/PatientVideo';
 import content from '@/content/parkinsons-disease';
 
 export const metadata: Metadata = {
@@ -25,4 +26,4 @@ export const metadata: Metadata = {
   }
 };
 
-export default function Page() { return <ContentPage content={content} canonicalPath="/parkinsons-disease/" parentBreadcrumb={{"title": "נוירולוגיה ושיקום", "path": "/neurology/"}} />; }
+export default function Page() { return <ContentPage content={content} canonicalPath="/parkinsons-disease/" parentBreadcrumb={{"title": "נוירולוגיה ושיקום", "path": "/neurology/"}} sectionExtras={{'מגדירים מטרה שאפשר לראות בחיים': <PatientVideo />}} />; }
