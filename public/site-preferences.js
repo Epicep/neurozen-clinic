@@ -2,7 +2,7 @@
   'use strict';
   if (window.neurozenTracking) return;
   window.neurozenTracking = true;
-  var gaId = 'G-81NVR5QKFE';
+  var gaId = 'G-CQ3Q4XPK6W';
   var metaId = '1901191164621490';
   var gaKey = 'neurozen-analytics-consent';
   var metaKey = 'neurozen-marketing-consent';
